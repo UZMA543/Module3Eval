@@ -11,8 +11,12 @@ constnavigate= useNavigate();
 const handlelogin =(e) =>{
 e.preventDefault();
 }; if (email === "admin@gmail.com" && password === "admin123") {
-navigate("/admin");
-};
+navigate("/Admin");
+localStorage.setItem('isAuthenticated', 'true'); 
+   
+} else {
+    
+}
 };
 
 return (
@@ -40,7 +44,8 @@ return (
                     required
                 />
             </div>
-            <button type="submit">Login</button>
+            <button type="login">Login</button>
+
         </form>
     </div>
 );

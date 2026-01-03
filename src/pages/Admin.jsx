@@ -6,7 +6,7 @@ const Admin = () => {
         email: '',
         message: ''
     });
-    Cons handle = (e) => {
+  const handle = (e) => {
         setData({ ...data, [e.target.name]: e.target.value });
     };
     const handleSubmit = (e) => {

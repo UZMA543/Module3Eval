@@ -17,46 +17,43 @@ const ResturantCard = ({ resturant }) => {
     };
 
     return (
-        <div className='resturant-card'>
-            <h3>{resturant.name}</h3>
-            <p>Cuisine: {resturant.cuisine}</p>
-            <p>Location: 
-                {resturant.location}</p>
+        <div className="resturant-card">
+            <h2>Resturant menu</h2>
             <form onSubmit={handleSubmit}>
-                <div className='form-group'>
-                    <label>Name:</label>
+                <div className="form-group">
+                    <label>Resturant Name:</label>
                     <input
-                        type='text'
-                        name='name'
+                        type="text"
+                        name="name"
                         value={data.name}
                         onChange={handleChange}
-                        required
                     />
                 </div>
-                <div className='form-group'>
+                <div className="form-group">
                     <label>Cuisine:</label>
                     <input
-                        type='text'
-                        name='cuisine'
+                        type="text"
+                        name="cuisine"
                         value={data.cuisine}
                         onChange={handleChange}
-                        required
                     />
                 </div>
-                <div className='form-group'>
+                <div className="form-group">
                     <label>Location:</label>
                     <input
-                        type='text'
-                        name='location'
+                        type="text"
+                        name="location"
                         value={data.location}
                         onChange={handleChange}
-                        required
                     />
                 </div>
-                <button type='submit'>Update Resturant</button>
+                <button type="submit">Update Resturant</button>
             </form>
-        </div>
-    );
-};
+
+
+
+         
+        </div>    );
+}
 
 export default ResturantCard;

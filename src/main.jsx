@@ -5,6 +5,9 @@ import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+   <BrouserRouter>
+
     <App />
-  </StrictMode>,
-)
+    </BrouserRouter>
+  </StrictMode>
+);
